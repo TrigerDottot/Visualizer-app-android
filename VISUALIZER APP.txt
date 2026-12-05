@@ -1,0 +1,31 @@
+Quiero una aplicación para crear visualizers de música. No importa el lenguaje.
+
+Que sea ligera, capas de instalarse en linux o correr en dev localmente.
+
+Que tenga motor de visualizadores personalizables.
+
+Que funcione mediante capas. Estas siendo el propio visualizer (espectro), sonido, background image y textos. Siendo el espectro, sonido y background image obligatorias, background image puede estar vacía pero la layer siempre está presente,
+
+Botones para hacer y desahacer globales.
+
+Guardar como proyecto o templates.
+
+Botones para inicar nuevo proyecto, cargar, examinar, y cosas así.
+
+Tema oscuro.
+
+Previsualización en tiempo real en un player. Reescalado o con calidad rebajada para mayor velocidad. Con su barra de progreso, botones de play/pause y stop (vovler al inicio) y pantalla completa. 
+
+Exportación de video con todas las capas en un solo video. Capacidad para elegir entre diferentes calidades y fps. Así como relaciones de aspecto universales para redes sociales.
+
+Distintos presets de espectros.
+	De barras, puntos, lineas. Muy personalizables. Desde posición y escala hasta número de las tramas. Cantidad de puntos, barras, tamaño, sombra, rango de frecuencias, difuminado, inclinación, rápidez de respuesta, colores sólidos, degradados, opacidad, detalles del color, personalización de gradiente. Entre otros ajustes más.
+ 
+Sonido.
+	Que me deje hacer drag & drop o cargar normal. Que acepte .wav y .mp3. Que me deje seleccionar el rango de reproducción si quiero, por default utiliza desde 0:00:00 hasta el final. Botones para reproducir cómo quedarían los rangos, tanto escuchar desde el rango de inicio y otro para el rango final. El volumen de la pista en general, que no afecte el espectro. Así como opción para fundido al inicio y al final.
+ 
+Background image.
+	Drag & drop o carga normal. Que me deje ponerle filtros de imagen, cambiar posición, escala, ángulo de giro, voltear x, y o ambos. Cambiar opacidad,  Ajustar brillo, contraste y saturación, balance de blancos. Que me deje hacer tramas con la imagen (por si acaso es png sin fondo).
+  
+Textos.
+	Capa simple, picker de fuentes instaladas en el sistema. Color, curvatura, escala, sombra, degradado, difuminado, gradientes, capacidad de reacción al sonido como el espectro, espaciado entre letras, voltear, girar, etc.

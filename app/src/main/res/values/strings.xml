@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Visualizer App</string>
+    <string name="untitled_project">Proyecto sin título</string>
+    <string name="new_project">Nuevo proyecto</string>
+    <string name="undo">Deshacer</string>
+    <string name="redo">Rehacer</string>
+    <string name="save">Guardar</string>
+    <string name="open_project">Abrir proyecto</string>
+    <string name="save_template">Guardar plantilla</string>
+    <string name="export_video">Exportar video</string>
+    <string name="layers">Capas</string>
+    <string name="properties">Propiedades</string>
+    <string name="import_audio">Importar audio</string>
+    <string name="import_image">Importar imagen</string>
+    <string name="fullscreen">Pantalla completa</string>
+    <string name="cancel">Cancelar</string>
+</resources>
